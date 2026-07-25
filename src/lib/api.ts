@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3000/chat'
+const API_URL = import.meta.env.VITE_API_URL ?? 'https://ia-backend-8q1m.onrender.com/chat'
 const ACCOUNT_URL = API_URL.replace(/\/chat$/, '/account')
 const TOKEN_KEY = 'ia_claud_api_token'
 
